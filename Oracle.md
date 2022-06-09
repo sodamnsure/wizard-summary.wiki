@@ -2,5 +2,5 @@
 
 ## Middleware Documentation
 
-* [Oracle GoldenGate]()
+* [Oracle GoldenGate](https://github.com/sodamnsure/wizard-summary/wiki/Oracle-GoldenGate)
 
