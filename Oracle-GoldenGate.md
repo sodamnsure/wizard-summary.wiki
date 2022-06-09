@@ -6,4 +6,4 @@
 
 
 
-[官网链接](https://docs.oracle.com/en/middleware/goldengate/index.html)
+**[官网链接](https://docs.oracle.com/en/middleware/goldengate/index.html)**
