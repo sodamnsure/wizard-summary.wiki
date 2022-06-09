@@ -1,4 +1,4 @@
-## Oracle GoldenGate
+## Oracle GoldenGate Products
 
 * [Oracle GoldenGate for Oracle](https://github.com/sodamnsure/wizard-summary/wiki/Oracle-GoldenGate-for-Oracle)
 
