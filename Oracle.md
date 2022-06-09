@@ -2,5 +2,5 @@
 
 ### Middleware Documentation
 
-* [Oracle GoldenGate](./Oracle GoldenGate.md)
+* [Oracle GoldenGate](./Oracle GoldenGate)
 
