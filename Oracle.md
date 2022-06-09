@@ -1,1 +1,6 @@
-Oracle常见技术
+
+
+### Middleware Documentation
+
+* [Oracle GoldenGate](./Oracle GoldenGate.md)
+
