@@ -3,7 +3,7 @@
 ### Database
 
 * [Doris]()
-* [Oracle](./Oracle)
+* [Oracle](https://github.com/sodamnsure/wizard-summary/wiki/Oracle)
 * [Mysql]()
 
 
@@ -12,3 +12,4 @@
 
 * [Spark]()
 * [Flink]()
+
