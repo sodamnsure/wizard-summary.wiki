@@ -1,6 +1,6 @@
 ## Common Technology Stack
 
-### Database
+### 1. Database
 
 * [Doris]()
 * [Oracle](https://github.com/sodamnsure/wizard-summary/wiki/Oracle)
@@ -8,7 +8,8 @@
 
 
 
-### Analytics Engine
+### 2. Analytics Engine
 
 * [Flink]()
 * [Spark]()
+
