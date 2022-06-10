@@ -2,3 +2,6 @@
 
 ## Installing Classic Architecture
 
+### Part I Getting Started with the Installation
+
+* Oracle Universal Installer(OUI)
